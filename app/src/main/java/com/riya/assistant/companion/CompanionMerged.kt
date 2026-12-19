@@ -198,7 +198,7 @@ class CompanionViewModel(app: Application) : AndroidViewModel(app) {
         enabled = true
     }
 
-    fun setEnabled(on: Boolean) {
+    fun setCompanionEnabled(on: Boolean) {
         enabled = on && profile != null
         CompanionStore.setEnabled(appCtx, enabled)
     }
