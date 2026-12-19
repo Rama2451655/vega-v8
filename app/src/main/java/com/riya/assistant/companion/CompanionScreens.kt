@@ -164,11 +164,11 @@ fun LonelinessToggleCard(vm: CompanionViewModel, onOpenChat: () -> Unit) {
                         if (vm.profile == null) {
                             showRegister = true
                         } else {
-                            vm.setEnabled(true)
+                            vm.setCompanionEnabled(true)
                             onOpenChat()
                         }
                     } else {
-                        vm.setEnabled(false)
+                        vm.setCompanionEnabled(false)
                     }
                 }
             )
